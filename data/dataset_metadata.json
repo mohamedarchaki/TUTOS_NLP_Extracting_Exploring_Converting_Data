@@ -1,0 +1,146 @@
+{
+  "author": "",
+  "author_email": "",
+  "creator_user_id": "02391106-2ff8-4f01-81e1-8dc81ac06205",
+  "id": "7e06a438-0126-4864-b1e3-c855435740e9",
+  "isopen": true,
+  "license_id": "odc-odbl",
+  "license_title": "Open Data Commons Open Database License (ODbL)",
+  "license_url": "https://opendefinition.org/licenses/odc-odbl",
+  "maintainer": "",
+  "maintainer_email": "",
+  "metadata_created": "2014-05-15T13:11:55.376189",
+  "metadata_modified": "2021-12-13T16:14:37.263215",
+  "name": "listes-des-etablissements-scolaires-publics",
+  "notes": "Liste des établissements scolaires publics par cycle. ",
+  "notes_ar": "قائمة مؤسسات التعليم العمومي ",
+  "num_resources": 3,
+  "num_tags": 1,
+  "organization": {
+    "id": "c5d43b27-7066-4cfd-8fb8-2589b0f984bd",
+    "name": "ministere-de-l-education-nationale-et-de-la-formation-professionnelle",
+    "title": "MENPS",
+    "type": "organization",
+    "description": "Données ouvertes du Ministère de l’Education Nationale, du Préscolaire et des Sports.",
+    "image_url": "2021-11-12-223054.326670ministere-education-Ar.png",
+    "created": "2014-04-25T14:07:33.630157",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "c5d43b27-7066-4cfd-8fb8-2589b0f984bd",
+  "private": false,
+  "state": "active",
+  "title": "Liste des établissements scolaires publics",
+  "title_ar": "قائمة مؤسسات التعليم العمومي",
+  "type": "dataset",
+  "url": "",
+  "version": "",
+  "extras": [
+    {
+      "key": "notes_fr",
+      "value": "Liste des établissements scolaires publics par cycle. "
+    },
+    {
+      "key": "title_fr",
+      "value": "Liste des établissements scolaires publics"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Données ouvertes dans le domaine de l'éducation.",
+      "display_name": "Education",
+      "id": "216ceb87-45ef-4ea6-8dc5-1365d83807d1",
+      "image_display_url": "https://data.gov.ma/data/uploads/group/2021-09-26-222531.403559EDUCATION.png",
+      "name": "education",
+      "title": "Education"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2017-12-18T14:02:56.989573",
+      "datastore_active": false,
+      "description": "Liste des établissements de l’enseignement primaire publics",
+      "format": "XLS",
+      "hash": "",
+      "id": "e86535ee-ca2a-4e58-99d7-85cd664a3b58",
+      "last_modified": "2017-12-18T14:02:56.974300",
+      "metadata_modified": "2017-12-18T14:03:30.124750",
+      "mimetype": "application/vnd.ms-excel",
+      "mimetype_inner": null,
+      "name": "Etablissements de l'enseigement primaire",
+      "package_id": "7e06a438-0126-4864-b1e3-c855435740e9",
+      "position": 0,
+      "resource_type": null,
+      "size": 1880064,
+      "state": "active",
+      "url": "https://data.gov.ma/data/dataset/7e06a438-0126-4864-b1e3-c855435740e9/resource/e86535ee-ca2a-4e58-99d7-85cd664a3b58/download/etab-ensprimaire-public-men-2.xls",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2017-12-18T14:03:30.132044",
+      "datastore_active": false,
+      "description": "Liste des établissements de l’enseignement secondaire et collégial publics",
+      "format": "XLS",
+      "hash": "",
+      "id": "1188fc70-4223-468f-bbec-32f6244284e1",
+      "last_modified": "2017-12-18T14:03:30.115086",
+      "metadata_modified": "2017-12-18T14:04:52.716538",
+      "mimetype": "application/vnd.ms-excel",
+      "mimetype_inner": null,
+      "name": "Liste des établissements de l’enseignement secondaire et collégial publics",
+      "package_id": "7e06a438-0126-4864-b1e3-c855435740e9",
+      "position": 1,
+      "resource_type": null,
+      "size": 454144,
+      "state": "active",
+      "url": "https://data.gov.ma/data/dataset/7e06a438-0126-4864-b1e3-c855435740e9/resource/1188fc70-4223-468f-bbec-32f6244284e1/download/etab-ensseccollegial-public.xls",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2017-12-18T14:04:52.723128",
+      "datastore_active": false,
+      "description": "Liste des établissement publics de l'enseignement secondaire qualifiant",
+      "format": "",
+      "hash": "",
+      "id": "6f0274f5-e23b-4abc-a549-ce8c0513e140",
+      "last_modified": "2017-12-18T14:06:14.792267",
+      "metadata_modified": "2017-12-18T14:06:14.802052",
+      "mimetype": "application/vnd.ms-excel",
+      "mimetype_inner": null,
+      "name": "établissement publics de l'enseignement secondaire qualifiant",
+      "package_id": "7e06a438-0126-4864-b1e3-c855435740e9",
+      "position": 2,
+      "resource_type": null,
+      "size": 269824,
+      "state": "active",
+      "url": "https://data.gov.ma/data/dataset/7e06a438-0126-4864-b1e3-c855435740e9/resource/6f0274f5-e23b-4abc-a549-ce8c0513e140/download/etab-enssecqualifiant-public-men.xls",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Education",
+      "id": "7633f8ea-fec8-4d45-ae5e-5e7f92ed174e",
+      "name": "Education",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": [],
+  "title_translated": {
+    "fr": "Liste des établissements scolaires publics",
+    "ar": "قائمة مؤسسات التعليم العمومي"
+  },
+  "notes_translated": {
+    "fr": "Liste des établissements scolaires publics par cycle. ",
+    "ar": "قائمة مؤسسات التعليم العمومي "
+  }
+}
